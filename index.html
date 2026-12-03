@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería de Arte Virtual | Recorrido Arquitectónico VR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">GALERÍA <span>VR</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#proyecto">Proyecto</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#galeria">Renders</a></li>
+          <li><a href="#cartel">Cartel</a></li>
+          <li><a href="#creditos">Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO PRINCIPAL -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Realidad Virtual A · UNACAR</span>
+        <h1>Recorrido Virtual: Galería de Arte Clásico y Contemporáneo</h1>
+        <p>
+          Un espacio museográfico inmersivo modelado en <strong>Blender</strong> y ambientado en tiempo real con <strong>Twinmotion</strong>, diseñado para democratizar el acceso cultural y explorar la iluminación arquitectónica aplicada a obras pictóricas históricas.
+        </p>
+        <div class="hero-buttons">
+          <a href="#videos" class="btn btn-primary">Ver Recorrido Virtual</a>
+          <a href="#proyecto" class="btn btn-outline">Explorar Proceso</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <!-- Reemplaza src con tu mejor render principal dentro de assets/ -->
+        <div class="image-frame">
+          <img src="assets/render-principal.jpg" alt="Vista principal de la galería virtual en Twinmotion" onerror="this.src='https://placehold.co/800x500/18181b/d4af37?text=Render+Principal+Twinmotion'" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBJETIVO, RELEVANCIA Y CURADURÍA -->
+  <section id="proyecto" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Concepto y Museografía</span>
+        <h2>Objetivo y Relevancia del Proyecto</h2>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Objetivo General</h3>
+          <p>
+            Desarrollar un entorno arquitectónico virtual de una galería de arte mediante modelado tridimensional optimizado en Blender y renderizado en tiempo real en Twinmotion, acompañado de soportes audiovisuales y digitales para su difusión.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Relevancia Cultural</h3>
+          <p>
+            Elimina barreras geográficas y de costos museográficos al permitir que cualquier usuario recorra salas iluminadas profesionalmente, apreciando obras de dominio público de acervos como <em>The Met Museum</em> y <em>Wikimedia Commons</em>.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Flujo Técnico 3D</h3>
+          <p>
+            Levantamiento arquitectónico a escala real (1:1), depuración topológica y corrección de normales (<em>Face Orientation</em>) en Blender, exportación FBX y configuración de materiales PBR, <em>Spotlights</em> y catálogo digital en Twinmotion.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS: PROMOCIONAL Y EXPLICATIVO -->
+  <section id="videos" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Producción Audiovisual</span>
+        <h2>Recorrido y Documentación Técnica</h2>
+      </div>
+
+      <div class="videos-grid">
+        <!-- VIDEO PROMOCIONAL -->
+        <div class="video-card">
+          <div class="video-wrapper">
+            <!-- INSTRUCCIÓN: Cuando subas tu video a YouTube (No listado), reemplaza el ID_VIDEO_PROMO en el src -->
+            <iframe
+              src="https://www.youtube.com/embed/ID_VIDEO_PROMO"
+              title="Video Promocional Galería Virtual"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-info">
+            <span class="tag">Video 01 · Comercial</span>
+            <h3>Video Promocional del Recorrido</h3>
+            <p>Presentación visual de las salas de exhibición, iluminación museográfica y selección pictórica en Full HD (1080p).</p>
+          </div>
+        </div>
+
+        <!-- VIDEO EXPLICATIVO -->
+        <div class="video-card">
+          <div class="video-wrapper">
+            <!-- INSTRUCCIÓN: Reemplaza ID_VIDEO_EXPLICATIVO por el enlace embed de tu video explicativo -->
+            <iframe
+              src="https://www.youtube.com/embed/ID_VIDEO_EXPLICATIVO"
+              title="Video Explicativo Flujo de Trabajo"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-info">
+            <span class="tag">Video 02 · Flujo de Trabajo</span>
+            <h3>Video Explicativo del Proceso</h3>
+            <p>Narración paso a paso del modelado en Blender, importación FBX, ambientación en Twinmotion y conclusiones individuales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA DE RENDERS Y CAPTURAS -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Resultados Visuales</span>
+        <h2>Capturas del Entorno Virtual</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="assets/sala-1.jpg" alt="Vista general Sala I" onerror="this.src='https://placehold.co/600x400/18181b/e4e4e7?text=Vista+Sala+I'" />
+          <figcaption>Sala I · Perspectiva general e iluminación ambiental</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/detalle-obras.jpg" alt="Iluminación dirigida en obras" onerror="this.src='https://placehold.co/600x400/18181b/e4e4e7?text=Detalle+Spotlights'" />
+          <figcaption>Iluminación puntual de acento (Spotlights) sobre lienzos</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/monitor-catalogo.jpg" alt="Monitor informativo con catálogo" onerror="this.src='https://placehold.co/600x400/18181b/e4e4e7?text=Monitor+Catalogo+Digital'" />
+          <figcaption>Monitor digital de consulta con catálogos de la muestra</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="assets/proceso-blender.jpg" alt="Modelado arquitectónico en Blender" onerror="this.src='https://placehold.co/600x400/18181b/e4e4e7?text=Modelado+3D+Blender'" />
+          <figcaption>Levantamiento arquitectónico y depuración en Blender</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARTEL PROMOCIONAL TABLOIDE -->
+  <section id="cartel" class="section section-dark">
+    <div class="container poster-grid">
+      <div class="poster-preview">
+        <!-- Reemplaza poster-tabloide.png con tu cartel exportado de Canva/Figma -->
+        <img src="assets/poster-tabloide.png" alt="Cartel Promocional Tamaño Tabloide" onerror="this.src='https://placehold.co/550x850/18181b/d4af37?text=Poster+Promocional+Tabloide'" />
+      </div>
+      <div class="poster-details">
+        <span class="subtitle">Identidad Gráfica</span>
+        <h2>Cartel Promocional (Formato Tabloide)</h2>
+        <p>
+          Pieza gráfica diseñada bajo estándares comerciales en formato doble carta (11 × 17 pulgadas), sintetizando la propuesta estética de la galería virtual, renders clave de las salas y datos curatoriales de la exhibición.
+        </p>
+        <ul class="specs-list">
+          <li><strong>Formato:</strong> Doble Carta / Tabloide (27.9 × 43.2 cm)</li>
+          <li><strong>Acervo Pictórico:</strong> The Met Museum & Wikimedia Commons</li>
+          <li><strong>Motor Gráfico:</strong> Blender 3D + Twinmotion</li>
+        </ul>
+        <a href="assets/poster-tabloide.png" target="_blank" class="btn btn-primary">Ver Cartel en Alta Resolución</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRÉDITOS ACADÉMICOS (OBLIGATORIOS POR RÚBRICA) -->
+  <footer id="creditos" class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3>Galería de Arte Virtual</h3>
+        <p>Universidad Autónoma del Carmen (UNACAR)</p>
+      </div>
+      <div class="footer-meta">
+        <p><strong>Integrante:</strong> Clever Rafael Hernández Zapata</p>
+        <p><strong>Asignatura:</strong> Realidad Virtual A</p>
+        <!-- REEMPLAZA EL NOMBRE DE TU DOCENTE AQUÍ -->
+        <p><strong>Docente:</strong> Cesar Octavio Guerra Guerrero</p>
+        <p><strong>Fecha de entrega:</strong> 07 Diciembre 2026</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Proyecto académico desarrollado con recursos libres de derechos.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
